@@ -74,8 +74,7 @@ ruby make-database.rb
 
 ngnixで動かす場合、
 
-    $ thin start --socket /dev/shm/example.socket -P ./thin.pid -d
-    # $ thin stop -P ./thin.pid
+    thin start --socket /dev/shm/example.socket -d
 
 とexample-webappをthinとUNIX Socketで起動して、以下のような設定でnginxを起動します。
 
