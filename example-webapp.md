@@ -9,20 +9,20 @@ http://flowers.libotama.so/ が実際に動いている例です。(登録とア
 
 (Ubuntu/Debian)
 
-    $ sudo apt-get install libmagickcore-dev libmagickwand-dev libmagic-dev
+    sudo apt-get install libmagickcore-dev libmagickwand-dev libmagic-dev
 
 (CentOS)
 
-    $ sudo yum install -y  ImageMagick-devel file-devel
+    sudo yum install -y  ImageMagick-devel file-devel
 
 (FreeBSD)
 
-    $ sudo pkg_add -r ImageMagick
+    sudo pkg_add -r ImageMagick
 
 Rubyの依存ライブラリをインストールします。
 
-    $ sudo gem install bundler
-    $ sudo bundle install
+    sudo gem install bundler
+    sudo bundle install
 
 ## 設定を編集
 
