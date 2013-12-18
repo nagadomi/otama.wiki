@@ -7,8 +7,10 @@ otamaはコンテンツベースの画像検索エンジンを構築するため
 
 - [[Getting Started]]
 - [[Example/Demo Application]]
-- [[Installation]]
-- [[Driver Reference]]
+- Installation
+  - [[Building from source]]
+  - [[Windows Binary]]
 - [[Ruby API Reference]]
 - [[C API Reference]]
+- [[Driver Reference]]
 - [[Tips]]
