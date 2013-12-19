@@ -37,7 +37,7 @@ AnimeFace Searchと同じことを [102 Category Flower Dataset](http://www.robo
 
 ## otama付属のexamples
 
-[[example webapp]] はSinatraを使ったウェブアプリケーションのサンプルプログラムです。AnimeFace Searchと102 Flowersはこのサンプルプログラムを少し改造しただけのものです。
+[[example webapp]] はSinatraで作ったウェブアプリケーションのサンプルプログラムです。AnimeFace Searchと102 Flowersはこのサンプルプログラムを少し改造しただけのものです。
 
 [[example UKBENCH]] は、otamaで[Recognition Benchmark Images](http://vis.uky.edu/~stewe/ukbench/)のスコアを計算するサンプルプログラムです。
 
