@@ -3,3 +3,6 @@
 実行には、[Visual Studio 2013 の Visual C++ 再頒布可能パッケージ](http://www.microsoft.com/ja-jp/download/details.aspx?id=40784)のインストールが必要です。
 
 アプリケーションをビルドする場合、`include`をインクルードパス、`lib`をライブラリパス、`bin`を実行可能パス(PATH)に含めてください。`bin/share`ディレクトリは、必ず`libotama-0.dll`の直下にあるようにしてください。
+
+配布しているWin32バイナリは、SSE2命令を使っているので、（かなり）古いCPUでは動きません。またSSE2までしか使っていないため、あまり速度的な性能は高くありません。(64bit Linuxで`--with-arch=native`でビルドしたときの半分の速度も出ないです。）
+
