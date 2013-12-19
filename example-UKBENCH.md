@@ -1,6 +1,4 @@
-[examples/ukbench](https://github.com/nagadomi/otama/tree/master/examples/ukbench) にUKBのスコアを算出する例があります。
-
-[Recognition Benchmark Images](http://vis.uky.edu/~stewe/ukbench/)を実行します。
+[examples/ukbench](https://github.com/nagadomi/otama/tree/master/examples/ukbench) に[Recognition Benchmark Images](http://vis.uky.edu/~stewe/ukbench/)(UKB)のスコアを算出する例があります。
 
 ## ukbenchデータを配置
 
