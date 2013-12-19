@@ -44,7 +44,7 @@ leveldb-develがEPELにしかないのでEPELを有効にします。
 gcc4.2はコンパイル時に Internal Error が出るので、新しめのgccを入れておきます。
 Clangのシステム(FreeBSD 10系)でも、ClangはOpenMPに対応していないのでgccをインストールします。
 
-    sudo pkg_add -r automake autoconf libtool wget
+    sudo pkg_add -r automake autoconf libtool
     sudo pkg_add -r gcc49
 
 ビルド周りの環境変数を設定します。
