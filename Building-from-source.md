@@ -89,7 +89,7 @@ Command Line Tools for XCodeとhomebrewはインストール済みとします�
 ## otamaのビルド・インストール
 
 ### eiioのビルド・インストール
-画像の読み込みライブラリ eiio をインストールします。ライセンスなどの理由でgiflibとリンクしたくない場合は、`configure`に`--disable-gif`オプションを付けるとGIFサポートを無効にできます。
+画像の読み込みライブラリ eiio をインストールします。
 
     curl -OJL https://github.com/nagadomi/eiio/archive/v0.5.6.tar.gz
     tar -xzvf eiio-0.5.6.tar.gz
@@ -101,7 +101,7 @@ Command Line Tools for XCodeとhomebrewはインストール済みとします�
     sudo ldconfig
 
 ### nvのビルド・インストール
-画像処理や数値計算のライブラリ nv をインストールします。ライセンスなどの理由でOpenSSLとリンクしたくない場合は、`configure`に`--disable-openssl`オプションを付けると、ハッシュ値の計算などを組み込みの関数で行うようになります（ただし性能は悪くなります）。
+画像処理や数値計算のライブラリ nv をインストールします。
 
     curl -OJL https://github.com/nagadomi/nv/archive/v2.1.4.tar.gz
     tar -xzvf nv-2.1.4.tar.gz
