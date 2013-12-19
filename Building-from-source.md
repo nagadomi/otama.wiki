@@ -25,7 +25,7 @@
     sudo yum -y install make gcc gcc-c++ autoconf automake libtool
 
 ##### 依存ライブラリ
-leveldb-develがEPELにしかないのでEPLEを有効にします。
+leveldb-develがEPELにしかないのでEPELを有効にします。
 
     curl -O http://ftp-srv2.kddilabs.jp/Linux/distributions/fedora/epel/6/x86_64/epel-release-6-8.noarch.rpm
     sudo rpm -ivh epel-release-6-8.noarch.rpm
@@ -38,7 +38,7 @@ leveldb-develがEPELにしかないのでEPLEを有効にします。
 ##### MySQLを使う場合
     sudo yum -y install mysql-libs mysql-devel
 
-### FreeBSD 9.2
+### FreeBSD 9.2 RELEASE
 
 ##### ビルドツール
 gcc4.2はコンパイル時に Internal Error が出るので、新しめのgccを入れておきます。
