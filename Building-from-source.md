@@ -98,6 +98,7 @@ Command Line Tools for XCodeとhomebrewはインストール済みとします�
     ./configure
     make
     sudo make install
+    sudo ldconfig
 
 ### nvのビルド・インストール
 画像処理や数値計算のライブラリ nv をインストールします。ライセンスなどの理由でOpenSSLとリンクしたくない場合は、`configure`に`--disable-openssl`オプションを付けると、ハッシュ値の計算などを組み込みの関数で行うようになります（ただし性能は悪くなります）。
@@ -109,6 +110,7 @@ Command Line Tools for XCodeとhomebrewはインストール済みとします�
     ./configure
     make
     sudo make install
+    sudo ldconfig
 
 ### otamaのビルド・インストール
 otamaをインストールします。make checkでotamaのテストが走ります。
@@ -121,3 +123,61 @@ otamaをインストールします。make checkでotamaのテストが走りま
     make
     make check
     sudo make install
+    sudo ldconfig
+
+#### configureで指定できるオプション
+
+##### --with-ruby=[ruby]
+otamaのRuby拡張ライブラリのターゲットとするRubyインタプリタを指定します。ruby19などコマンド名にバージョンが入っている場合は、`--with-ruby=ruby19` と指定してください。
+
+またRuby拡張ライブラリのビルドには、Rubyのヘッダファイルやmkmfが必須なので `ruby-dev`などの開発パッケージをあらかじめインストールしておいてください。
+
+##### --without-ruby
+otamaのRuby拡張を無効にします。
+
+##### --with-arch=[arch name]
+生成されるバイナリのターゲットCPUを指定します。`native`、`generic`、またはgccの-marchオプションで指定可能な値を指定します。
+
+デフォルトは`native`になっています。`native`だとコンパイルした環境のCPUで使える命令は使うので、異なるCPUでは動かないバイナリが生成される場合があります。Debian Packageなど一般的な環境で動くバイナリを作る必要のある場合は`generic`を指定してください。ただし、`generic`を指定した場合、一部のドライバで性能が著しく低下します。
+
+Aamazon EC2やVPSなどの仮想環境において、`--with-arch=native`だと動かないことがあるようです。これはgccから見えているCPUの命令セットとVirtual Machineが実行できる命令セットに不整合があるためAVXなど新しいめの命令を使ってコンパイルされたバイナリが動かないという症状のようです。
+
+- コンパイル時に`no such instruction`エラーが出る
+- 実行時に`Illegal Instruction`例外が出る
+
+場合は、eiio、nv、otama、それぞれの`configure`で `--with-arch=corei7`や`--with-arch=core2` など互換性のある下位のCPUを指定してみてください。
+
+##### --enable-popcnt
+Intel/AMD CPUのPOPCNT命令を有効にします。Intel CPUの場合、`--with-arch`オプションでPOPCNTに対応しているアーキテクチャを指定すると自動で有効になっていますが、一部のAMD CPUでは、POPCNTが有効にならないので明示的に指定できるようにしています。POPCNT命令が使えると、一部のドライバの性能が4〜10倍程度よくなります。
+
+##### --enable-pgsql
+指定するとPostgreSQLのサポートが有効になります。otamaのビルドには`libpq`が必須になります。
+
+otamaの設定で、
+
+    database:
+      driver: pgsql
+
+と指定するとPostgreSQLのDBIが使われます。
+
+##### --enable-mysql
+指定するとMySQLのサポートが有効になります。otamaのビルドには`libmysqlclient`が必須になります。
+
+otamaの設定で、
+
+    database:
+      driver: mysql
+
+と指定するとMySQLのDBIが使われます。
+
+##### --disable-sqlite3
+指定するとSQLite3のサポート(デフォルト)が無効になります。
+
+##### --disable-leveldb
+指定するとLevelDBのサポート(デフォルト)が無効になります。`id`ドライバは、LevelDBを使った`bovw512k_iv_ldb`ではなくオンメモリ転置インデックスを使った`bovw512k_iv`のエイリアスに変わります。Otama KVS APIもなくなるので、exampleなどが動かなくなります。
+
+##### --disable-openmp
+指定するとOpenMPのサポート(デフォルト)が無効になります。OpenMPに対応していないコンパイラを使いたい場合や、otama側で並列処理をしてほしくない場合に指定します。ただし、指定すると全体的な性能が著しく低下します。
+
+##### --enable-debug
+デバッグ用のシンボルと実行時のアサーションを有効にし、コンパイラ最適化オプションを無効化します。デバッグ用。
