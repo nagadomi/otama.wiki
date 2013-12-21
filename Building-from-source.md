@@ -115,9 +115,9 @@ Command Line Tools for XCodeとhomebrewはインストール済みとします�
 ### otamaのビルド・インストール
 otamaをインストールします。make checkでotamaのテストが走ります。
 
-    curl -OJL https://github.com/nagadomi/otama/archive/v0.7.0.tar.gz
-    tar -xzvf otama-0.7.0.tar.gz
-    cd otama-0.7.0
+    curl -OJL https://github.com/nagadomi/otama/archive/v0.7.1.tar.gz
+    tar -xzvf otama-0.7.1.tar.gz
+    cd otama-0.7.1
     ./autogen.sh
     ./configure
     make
