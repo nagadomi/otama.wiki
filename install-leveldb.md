@@ -14,3 +14,5 @@ LevelDBパッケージのバージョンが1.5未満の場合は、otama側で�
     make
     sudo make install
     sudo ldconfig
+
+/usr/local にインストールされます。
