@@ -15,3 +15,5 @@ otamaはコンテンツベースの画像検索エンジンを構築するため
 - [[C API Reference]]
 - [[Driver Reference]]
 - [[Tips]]
+- misc
+  - [[Install leveldb]]
