@@ -1,4 +1,4 @@
-LevelDBパッケージのバージョンが1.5未満の場合は、対応していないので、最新のバージョンをソースコードからインストールしてください。
+LevelDBパッケージのバージョンが1.5未満の場合は、otama側では対応していないので、最新のバージョンをインストールしてください。
 
 [Downloads - leveldb](http://code.google.com/p/leveldb/downloads/list)
 
