@@ -13,6 +13,8 @@
     sudo apt-get install libpng-dev libjpeg-dev libgif-dev
     sudo apt-get install libssl-dev libyaml-dev libsqlite3-dev libleveldb-dev
 
+Ubuntu 12.04では、libleveldb-devのバージョンが古すぎて対応していないので、最新のバージョンをソースから入れてください。1.5以上が必要です。
+
 ##### PostgreSQLを使う場合
     sudo apt-get install libpq-dev
 
