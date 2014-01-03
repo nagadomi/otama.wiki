@@ -15,7 +15,7 @@
 `-c`オプションで設定ファイルを指定します。
 
 ## otama_drop_index
-ローカル側検索用データを破棄します。`otama_pull`で再構築されます。
+ローカル側検索用データ構造を破棄します。`otama_pull`で再構築されます。
 
     otama_drop_index -c otama.yaml
 
