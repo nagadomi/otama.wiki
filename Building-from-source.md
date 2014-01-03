@@ -191,7 +191,7 @@ OS XやFreeBSD 10などClangの環境が増えてきています。
 
 Clangの環境でgccを使ってotamaをビルドすると問題が出る場合があります。いまのところ気づいているのは、
 
-- libyamlがFILE*を関数のインターフェースを使っているのでlibyamlとotamaで異なるC標準ライブラリをリンクしている場合にFILE構造体に互換性がなくstdioまわりが壊れる
+- libyamlがFILE*を関数のインターフェースに使っているのでlibyamlとotamaで異なるC標準ライブラリをリンクしている場合にFILE構造体に互換性がなくstdioまわりが壊れる
 
 です。
 
