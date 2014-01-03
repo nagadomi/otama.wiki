@@ -193,6 +193,6 @@ Clangの環境でgccを使ってotamaをビルドすると問題が出る場合�
 
 - libyamlがFILE*を関数のインターフェースに使っているのでlibyamlとotamaで異なるC標準ライブラリをリンクしている場合にFILE構造体に互換性がなくstdioまわりが壊れる
 
-です。
+です。libyamlもgccでビルドしなおせば動くと思います。
 
 他にLevelDBのC++ APIを使っている場合に、std::stringに互換性がないという問題もありましたが、これは対応済みです。(C APIを使うようにした)
