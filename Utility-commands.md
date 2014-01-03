@@ -71,7 +71,9 @@
 ## otama_search
 検索を実行します。
 
-    otama_search -c config.yaml path/to/image-file
+    otama_search -c config.yaml -n 10 path/to/query-image-file
+
+`-c`オプションで設定ファイルを指定します。`-n`オプションで検索結果の最大件数を指定します。
 
 出力は次のようなフォーマットです。
 
