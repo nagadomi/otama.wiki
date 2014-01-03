@@ -10,10 +10,30 @@ otamaはコンテンツベースの画像検索エンジンを構築するため
 - Installation
   - [ソースコードからのビルド](wiki/Building from source)
   - [[Windows Binary]]
-- [古いバージョンからのアップグレード](wiki/Upgrade)
-- [[Ruby API Reference]]
-- [[C API Reference]]
-- [[Driver Reference]]
-- [[Tips]]
-- misc
+  - [古いバージョンからのアップグレード](wiki/Upgrade)
+- [[Utility Commands]]
+- [[Ruby API]]
+- [[C API]]
+- Drivers
+  - bovw*
+    - bovw2k
+    - bovw8k
+    - bovw512k_iv (id)
+    - bovw512k_iv_ldb (id)
+    - bovw8k_sboc (sim)
+    - bovw*_nodb
+  - vlad*
+    - vlad_nodb
+    - vlad64_nodb
+    - vlad128_nodb
+    - vlad256_nodb
+    - vlad512_nodb
+  - sboc (color)
+  - lmca*
+    - lmca_vlad
+    - lmca_hsv
+    - lmca_vlad_hsv
+    - lmca_vladhsv
+    - lmca*_nodb
+- Miscellaneous
   - [[Install leveldb]]
