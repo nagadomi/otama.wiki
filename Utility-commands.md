@@ -75,7 +75,6 @@
 
 出力は次のようなフォーマットです。
 
-    % otama_search -c config.yaml ./ukbench/full/ukbench00000.jpg                                
     [
     	{ "id": "a03651753294d13e6868307283aed0908e20e2a0", "value": {"similarity": 1.000000e+00} },
     	{ "id": "5a9770eb4539b577e1abf57beca0d5487756280e", "value": {"similarity": 1.976278e-01} },
