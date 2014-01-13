@@ -9,6 +9,7 @@
 
 ## 起動 & テスト実行
 
+    bundle install
     thin start -p 4568 -P ./thin.pid -d
     ruby test.rb
     thin stop -P ./thin.pid
