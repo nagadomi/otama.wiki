@@ -1,4 +1,11 @@
-[examples/ukbench](https://github.com/nagadomi/otama/tree/master/examples/ukbench) に[Recognition Benchmark Images](http://vis.uky.edu/~stewe/ukbench/)(UKB)のスコアを算出する例があります。
+[examples/ukbench](https://github.com/nagadomi/otama/tree/master/examples/ukbench) に[Recognition Benchmark Images](http://vis.uky.edu/~stewe/ukbench/)(ukbench)のスコアを算出する例があります。
+
+ukbenchは、特定物体認識のベンチマークデータです。
+以下のような各物体を4つの異なる見え方で撮影した写真10200枚(2550物体*4)からなります。
+
+![ukbench](https://raw.githubusercontent.com/nagadomi/misc-image/master/otama/ukbench.png)
+
+ベンチマークでは、各写真をクエリに類似度の高い上位4つの写真を検索し、4つのうちの正解数の平均をスコアとします。最高スコアは4です。
 
 ## ukbenchデータを配置
 
@@ -47,3 +54,17 @@ import.shでやっていることについては、[[example-webapp]]を参照�
     ./ukbench_vlad
 
 で実行します。
+
+## 実験結果
+<table>
+  <tr><th>Driver</th><th>UKB Score</th></tr>
+  <tr><td>bovw2k</td><td>2.88</td></tr>
+  <tr><td>bovw8k</td><td>3.01</td></tr>
+  <tr><td>sboc (color)<td>3.2</td></tr>
+  <tr><td>bovw2k_sboc</td><td>3.59</td></tr>
+  <tr><td>bovw8k_sboc (sim)</td><td>3.64</td></tr>                                             
+  <tr><td>bovw512k_iv (id)</td><td>3.0</td></tr>
+  <tr><td>vlad_nodb</td><td>3.16</td></tr>                                                       
+</table>
+
+色を使っているドライバ(color,sim)でスコアが高いのは、物体ごとの撮影環境(背景など)が同じことが影響しています。                                               
