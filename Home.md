@@ -7,6 +7,9 @@ otamaはコンテンツベースの画像検索エンジンを構築するため
 
 - [[Getting Started]]
 - [[Example/Demo Application]]
+  - [[example-webapp]]
+  - [[example-rpc]]
+  - [[example-ukbench]]
 - Installation
   - [ソースコードからのビルド](wiki/Building from source)
   - [[Windows Binary]]
