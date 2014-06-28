@@ -7,7 +7,7 @@
 
     bundle install
 
-## 起動 & テスト実行
+## 起動 & テスト実行 & 停止
 
     bundle install
     thin start -p 4568 -P ./thin.pid -d
