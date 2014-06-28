@@ -23,6 +23,7 @@ Otama Function|HTTP Method|Path|Parameters
 Insert  | POST | / | file: 追加する画像データ(PNG/JPEG/GIF)を添付する
 Remove  | DELETE | /\<otama_id\> | pathに削除するotama_idを指定する
 Search  | POST | /search | file: クエリとなる画像データ(PNG/JPEG/GIF)を添付する / id: クエリとなるotama_idを指定する / string: クエリとなる特徴量文字列を指定する
+Pull | POST | /pull |
 
 ### 応答
 応答は、JSON形式で返します。
