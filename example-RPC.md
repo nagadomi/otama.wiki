@@ -5,7 +5,7 @@
 
 ## 必要なライブラリのインストール
 
-    sudo bundle install
+    bundle install
 
 ## 起動 & テスト実行
 
