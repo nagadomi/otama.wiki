@@ -106,9 +106,9 @@ Command Line Tools for XCodeとhomebrewはインストール済みとします�
 ### nvのビルド・インストール
 画像処理や数値計算のライブラリ nv をインストールします。
 
-    curl -OJL https://github.com/nagadomi/nv/archive/v2.1.4.tar.gz
-    tar -xzvf nv-2.1.4.tar.gz
-    cd nv-2.1.4
+    curl -OJL https://github.com/nagadomi/nv/archive/v2.2.0.tar.gz
+    tar -xzvf nv-2.2.0.tar.gz
+    cd nv-2.2.0
     ./autogen.sh
     ./configure
     make
@@ -118,9 +118,9 @@ Command Line Tools for XCodeとhomebrewはインストール済みとします�
 ### otamaのビルド・インストール
 otamaをインストールします。make checkでotamaのテストが走ります。
 
-    curl -OJL https://github.com/nagadomi/otama/archive/v0.7.2.tar.gz
-    tar -xzvf otama-0.7.2.tar.gz
-    cd otama-0.7.2
+    curl -OJL https://github.com/nagadomi/otama/archive/v0.7.3.tar.gz
+    tar -xzvf otama-0.7.3.tar.gz
+    cd otama-0.7.3
     ./autogen.sh
     ./configure
     make
