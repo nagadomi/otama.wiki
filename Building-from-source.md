@@ -94,9 +94,9 @@ Command Line Tools for XCodeとhomebrewはインストール済みとします�
 ### eiioのビルド・インストール
 画像の読み込みライブラリ eiio をインストールします。
 
-    curl -OJL https://github.com/nagadomi/eiio/archive/v0.5.6.tar.gz
-    tar -xzvf eiio-0.5.6.tar.gz
-    cd eiio-0.5.6
+    curl -OJL https://github.com/nagadomi/eiio/archive/v0.5.7.tar.gz
+    tar -xzvf eiio-0.5.7.tar.gz
+    cd eiio-0.5.7
     ./autogen.sh
     ./configure
     make
