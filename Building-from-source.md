@@ -106,8 +106,8 @@ Command Line Tools for XCodeとhomebrewはインストール済みとします�
 ### nvのビルド・インストール
 画像処理や数値計算のライブラリ nv をインストールします。
 
-    curl -OJL https://github.com/nagadomi/nv/archive/v2.2.0.tar.gz
-    tar -xzvf nv-2.2.0.tar.gz
+    curl -OJL https://github.com/nagadomi/nv/archive/v2.2.1.tar.gz
+    tar -xzvf nv-2.2.1.tar.gz
     cd nv-2.2.0
     ./autogen.sh
     ./configure
