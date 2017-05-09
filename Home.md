@@ -11,7 +11,7 @@ otamaはコンテンツベースの画像検索エンジンを構築するため
   - [[example-rpc]]
   - [[example-ukbench]]
 - Installation
-  - [ソースコードからのビルド](wiki/Building from source)
+  - [ソースコードからのビルド](wiki/Building-from-source)
   - [[Windows Binary]]
   - [古いバージョンからのアップグレード](wiki/Upgrade)
 - [[Utility Commands]]
